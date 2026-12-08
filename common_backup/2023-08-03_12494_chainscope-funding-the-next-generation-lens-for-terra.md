@@ -242,7 +242,6 @@ We would love to support the Terra ecosystem. Lack of funding, however, makes it
 |![image](images/img_7d5d2e1f76ef.jpg)|"Chainscope has unparalleled features when it comes to block explorers. From looking up IBC details, smart contract-development, and ease of use. Chainscope is my go-to explorer. - [PFC](https://twitter.com/pfc_validator?s=21), Validator |
 |![image](images/img_a66f9671cd90.jpg)|“We love your explorer. By far the best in the business.” - [JGnft](https://twitter.com/JGnft_is_me), [Backbone Labs](https://twitter.com/BackBone_Labs) |
 |![image](images/img_e8aa9a80c7bf.jpg)|“I’ve had many requests for Chainscope on Juno because it’s better than Mintscan & Ping. (plus ships quicker)” - [Reece Williams](https://twitter.com/Reecepbcups_), Juno Core Dev |
-|![image](images/img_7069b0fc970f.jpg)|"Chainscope is my personal favorite." - Daniel, of Scandinodes and [Capapult](https://twitter.com/capapult)|
 |![image](images/img_36930cd2311d.jpg)| "I've been using Chainscope since they first launched, they have done an amazing job for the community, its my one stop explorer." - Shaun, from [Smart Stake](https://twitter.com/SmartStake) |
 
 # Team
